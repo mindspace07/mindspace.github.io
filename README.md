@@ -3,7 +3,7 @@
 
 My personal portfolio website. I'm a Junior Software Developer, AI Engineer and Full Stack Developer based in Bengaluru, India.
 
-**Live site:** https://mindspace07.github.io
+**Live site:** mindspace-portfolio.netlify.app
 
 ## Sections
 - About me
